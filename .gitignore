@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+macos/build/
+*.app/
+.DS_Store
+*.swp
+.env
